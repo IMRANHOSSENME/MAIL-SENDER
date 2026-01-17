@@ -15,7 +15,7 @@
     "express": "^4.18.2"
   },
   "devDependencies": {
-    "@vercel/node": "^3.0.12"
+    "@vercel/node": "^5.5.23"
   },
   "keywords": ["email", "api", "vercel", "nodejs", "smtp"],
   "author": "IMRAN HOSSEN",
